@@ -1,1 +1,1 @@
-Welcome to the JetBrainsMono wiki!
+[List of supported symbols](https://github.com/JetBrains/JetBrainsMono/wiki/List-of-supported-symbols)
